@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+results/
+data/*
+!data/README.md
+*.onnx
+*.mp4
+*.mov
+*.docx
+*.pdf
+.env*
+*.key
+*.pem
+.vscode/
+.idea/
+*.log
